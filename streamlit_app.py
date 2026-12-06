@@ -1,6 +1,7 @@
 import streamlit as st
 
 st.title("🎓 CGPA to Percentage Calculator (As per JNTUK)")
+st.set_page_config(page_title="PercentageCalculator", page_icon="🎓", layout="centered")
 
 sgpa1 = st.number_input(
     "Enter your 1st Sem SGPA:",
